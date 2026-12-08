@@ -1,0 +1,7 @@
+time_s,dominant_frequency_hz,estimated_rpm,note
+6.25,378,7560,fundamental
+12.0,358,7160,fundamental
+18.0,388,7760,fundamental; loudest peak 1162 Hz was 3rd harmonic
+25.0,380,7600,fundamental
+35.0,374,7480,fundamental
+50.0,372,7440,fundamental; loudest peak 1394 Hz was a harmonic

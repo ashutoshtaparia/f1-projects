@@ -1,0 +1,22 @@
+time_s,rpm_before,rpm_after,note
+2.50,7560,5240,drop to ~5300 floor - probably tracker dropout
+11.25,7760,5360,drop to ~5300 floor - probably tracker dropout
+13.25,7240,5440,drop to ~5300 floor - probably tracker dropout
+37.50,7120,5520,drop to ~5300 floor - probably tracker dropout
+42.25,7520,6520,small drop - uncertain
+54.00,7240,5360,drop to ~5300 floor - probably tracker dropout
+64.50,7160,5360,drop to ~5300 floor - probably tracker dropout
+69.00,8960,7400,drop from higher revs - possible shift
+83.75,7400,5400,drop to ~5300 floor - probably tracker dropout
+87.75,7640,5240,drop to ~5300 floor - probably tracker dropout
+89.25,10600,8200,clear sawtooth drop - likely shift
+90.75,8160,5800,drop after high revs - possible shift
+95.00,11680,7400,clear sawtooth drop - likely shift
+97.00,12440,7280,clear sawtooth drop - likely shift
+103.50,12120,9800,clear sawtooth drop - likely shift
+104.00,9800,8640,continuation of previous drop - uncertain
+107.00,9600,8560,small drop - uncertain
+109.50,11240,10080,small drop - uncertain
+111.50,12200,11160,end of file - not a shift
+111.75,11160,10160,end of file - not a shift
+112.00,10160,8600,end of file - not a shift
