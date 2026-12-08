@@ -1,14 +1,14 @@
 # Project 1 — Calculate F1 Braking Distances
 
 ## Objective
-To see how far a Formula 1 car travels while breaking. The speed taken to break starts from 300 km/hr and the braking distance changes are also calculated with change in speed and deceleration.
+To see how far a Formula 1 car travels while braking. The speed taken to break starts from 300 km/hr and the braking distance changes are also calculated with change in speed and deceleration.
 
 ## Method
 I built a calculator in Excel (braking-distances.xlsx) and one in Python too (calculator.py). 
 
-Both these versions use the formula d = v²/2a, where d is breaking distance (in meters), v is the starting speed (meters per second, m/s) and a is constant deceleration (meters per second squared, m/s²)
+Both these versions use the formula d = v²/2a, where d is braking distance (in meters), v is the starting speed (meters per second, m/s) and a is constant deceleration (meters per second squared, m/s²)
 
-I tested four speeds that were 100, 200, 300 and 350, all in km/hr and sex decelerations from 1g to 6g. Appropriate speed conversion was made from km/hr to m/s by dividing the speed by 3.6. Similarly deceleration were converted to m/s² from g by multiplying by 9.81.
+I tested four speeds that were 100, 200, 300 and 350, all in km/hr and six deceleration from 1g to 6g. Appropriate speed conversion was made from km/hr to m/s by dividing the speed by 3.6. Similarly deceleration were converted to m/s² from g by multiplying by 9.81.
 
 The calculator built in Excel and Python both give the same answers for all values in all conditions. 
 
@@ -22,4 +22,4 @@ The speed sweep at 5g shows the v² effect clearly: doubling the speed from 100 
 The two tables and the graph are in the results folder.
 
 ## Limitation
-This calculator uses a simple constant-deceleration model. In real breaking, deceleration is not constant. The downforce changes, grip changes, tyre pressure, track condition, and the driver modulates the brake pedal as needed are some of the factors that affect the breaking distance. Also the real F1 cars can peak above 5g. The results achieved are hence a clean comparison of speed and deceleration, not a true measure of actual braking distance. 
+This calculator uses a simple constant-deceleration model. In real braking, deceleration is not constant. The down-force changes, grip changes, Tyre pressure, track condition, and the driver modulates the brake pedal as needed are some of the factors that affect the braking distance. Also the real F1 cars can peak above 5g. The results achieved are hence a clean comparison of speed and deceleration, not a true measure of actual braking distance. 
