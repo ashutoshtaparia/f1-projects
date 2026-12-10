@@ -8,7 +8,7 @@ I built a calculator in Excel (braking-distances.xlsx) and one in Python too (ca
 
 Both these versions use the formula d = v²/2a, where d is braking distance (in meters), v is the starting speed (meters per second, m/s) and a is constant deceleration (meters per second squared, m/s²)
 
-I tested four speeds that were 100, 200, 300 and 350, all in km/hr and six deceleration. Appropriate speed conversion was made from km/hr to m/s by dividing the speed by 3.6. Similarly decelerations were converted to m/s² from g by multiplying by 9.81.
+I tested four speeds that were 100, 200, 300 and 350, all in km/hr and six deceleration. Appropriate speed conversion was made from km/hr to m/s by dividing the speed by 3.6. Similarly the six decelerations were converted to m/s² from g by multiplying by 9.81.
 
 The calculator built in Excel and Python both give the same answers for all values in all conditions. 
 
