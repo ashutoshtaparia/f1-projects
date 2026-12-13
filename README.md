@@ -1,0 +1,28 @@
+# F1 Projects
+
+A collection of Formula 1 engineering projects I have built to practise the
+skills used in motorsport engineering: vehicle dynamics, data analysis and
+Python. Each project folder contains the code or calculator, the data used,
+the results, and a README explaining the objective, method, result and
+limitation.
+
+## Projects
+
+### [Project 1 — Calculate F1 Braking Distances](01-braking-distances/)
+How far does an F1 car travel while braking? Built in Excel and Python using
+d = v²/2a. From 300 km/h at 5g, the car stops in 70.8 m and 1.7 s.
+
+### [Project 2 — Analyse F1 Engine Sounds](02-engine-sounds/)
+How fast is the engine spinning, judged only from its sound? Using the firing
+frequency of a V6 four-stroke (RPM = frequency × 20), six steady slices gave
+7,160–7,760 RPM, and 21 candidate gear shifts were found across the clip.
+
+### [Project 3 — Build a Delta-Time Indicator](03-delta-time/)
+A timing screen in Python comparing every lap against a reference lap, sector
+by sector, with purple fastest sectors. From Verstappen's first stint at Abu
+Dhabi, the theoretical best lap was 89.273 s — only 0.023 s faster than his
+actual best lap of 89.296 s.
+
+## Tools used
+
+Python (Pandas, Matplotlib, NumPy, SciPy), Excel, Audacity.
