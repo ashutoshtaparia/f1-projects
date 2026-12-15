@@ -29,6 +29,13 @@ pole lap drawn from telemetry and coloured by speed: 324 km/h at the fastest
 point, 89 km/h at the Loop, and about 59% of the lap over 250 km/h, with
 seven braking zones marked.
 
+### [Project 5 — Fuel Mass Flow and Powertrain Thermodynamics](05-fuel-mass-flow/)
+How much useful power can be produced from a fuel flow limit of 100 kg/h?
+Using a representative racing-gasoline lower heating value of 43.5 MJ/kg, the
+fuel supplies 1208.3 kW of theoretical thermal power. Raising thermal
+efficiency from 45% to 50% increases useful power from 543.8 kW to 604.2 kW,
+a gain of 60.4 kW without burning more fuel.
+
 ## Tools used
 
 Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
