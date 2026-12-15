@@ -1,4 +1,4 @@
-# Project 6: Ballast Optimization | Mass Distribution
+# Project 6: Ballast Optimization: Mass Distribution
 
 ## Objective
 
