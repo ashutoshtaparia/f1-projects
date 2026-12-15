@@ -1,4 +1,4 @@
-# Project 2 — Analyse F1 Engine Sounds
+# Project 2: Engine Sound Analysis: Reading RPM from Audio
 
 ## Objective
 To see how fast a Formula 1 engine is spinning just by listening to it. The sound taken is from Isack Hadjar's pole lap at the 2026 Abu Dhabi Grand Prix, from the official Formula 1 YouTube channel, and the RPM is estimated from the sound and the gear shifts are also identified.
