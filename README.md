@@ -23,6 +23,12 @@ by sector, with purple fastest sectors. From Verstappen's first stint at Abu
 Dhabi, the theoretical best lap was 89.273 s — only 0.023 s faster than his
 actual best lap of 89.296 s.
 
+### [Project 4 — Circuit Mapping and Speed Visualisation](04-circuit-mapping/)
+What does a pole lap look like as a map? Verstappen's 2025 British Grand Prix
+pole lap drawn from telemetry and coloured by speed: 324 km/h at the fastest
+point, 89 km/h at the Loop, and about 59% of the lap over 250 km/h, with
+seven braking zones marked.
+
 ## Tools used
 
-Python (Pandas, Matplotlib, NumPy, SciPy), Excel, Audacity.
+Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
