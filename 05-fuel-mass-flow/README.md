@@ -1,4 +1,4 @@
-# Project 5: Fuel Mass Flow and Powertrain Thermodynamics
+# Project 5: Fuel Mass Flow: Powertrain Thermodynamics
 
 ## Objective
 
