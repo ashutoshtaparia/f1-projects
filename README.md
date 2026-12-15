@@ -36,6 +36,12 @@ fuel supplies 1208.3 kW of theoretical thermal power. Raising thermal
 efficiency from 45% to 50% increases useful power from 543.8 kW to 604.2 kW,
 a gain of 60.4 kW without burning more fuel.
 
+### [Project 6 — Ballast Optimization and Mass Distribution](06-ballast-optimization/)
+Where must ballast sit to keep static front axle load inside the 44.5% to
+46.0% window? Using a transparent lumped-mass model at 798 kg total mass and
+a 3600 mm wheelbase, the allowable ballast position range is 809.6 mm to
+1707.4 mm from the front axle, with the mid-window position at 1258.5 mm.
+
 ## Tools used
 
 Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
