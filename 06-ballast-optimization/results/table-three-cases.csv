@@ -1,0 +1,4 @@
+case,front_axle_load_percent,rear_axle_load_percent,front_axle_load_kg,rear_axle_load_kg,cog_position_mm_from_front_axle,ballast_position_mm_from_front_axle
+Rear-biased edge,44.50,55.50,355.11,442.89,1998.0,1707.4
+Mid-window,45.25,54.75,361.10,436.90,1971.0,1258.5
+Front-biased edge,46.00,54.00,367.08,430.92,1944.0,809.6
