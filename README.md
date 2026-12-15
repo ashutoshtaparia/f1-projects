@@ -8,11 +8,11 @@ limitation.
 
 ## Projects
 
-### [Project 1 — Calculate F1 Braking Distances](01-braking-distances/)
+### [Project 1: Braking Distances: Stopping from 300 km/h](01-braking-distances/)
 How far does an F1 car travel while braking? Built in Excel and Python using
 d = v²/2a. From 300 km/h at 5g, the car stops in 70.8 m and 1.7 s.
 
-### [Project 2 — Analyse F1 Engine Sounds](02-engine-sounds/)
+### [Project 2: Engine Sound Analysis: Reading RPM from Audio](02-engine-sounds/)
 How fast is the engine spinning, judged only from its sound? Using the firing
 frequency of a V6 four-stroke (RPM = frequency × 20), six steady slices gave
 7,160–7,760 RPM, and 21 candidate gear shifts were found across the clip.
@@ -29,14 +29,14 @@ pole lap drawn from telemetry and coloured by speed: 324 km/h at the fastest
 point, 89 km/h at the Loop, and about 59% of the lap over 250 km/h, with
 seven braking zones marked.
 
-### [Project 5 — Fuel Mass Flow and Powertrain Thermodynamics](05-fuel-mass-flow/)
+### [Project 5:  Fuel  Mass  Flow:  Powertrain  Thermodynamics](05-fuel-mass-flow/)
 How much useful power can be produced from a fuel flow limit of 100 kg/h?
 Using a representative racing-gasoline lower heating value of 43.5 MJ/kg, the
 fuel supplies 1208.3 kW of theoretical thermal power. Raising thermal
 efficiency from 45% to 50% increases useful power from 543.8 kW to 604.2 kW,
 a gain of 60.4 kW without burning more fuel.
 
-### [Project 6 — Ballast Optimization and Mass Distribution](06-ballast-optimization/)
+### [Project  6:  Ballast  Optimization:  Mass  Distribution](06-ballast-optimization/)
 Where must ballast sit to keep static front axle load inside the 44.5% to
 46.0% window? Using a transparent lumped-mass model at 798 kg total mass and
 a 3600 mm wheelbase, the allowable ballast position range is 809.6 mm to
