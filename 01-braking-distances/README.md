@@ -1,4 +1,4 @@
-# Project 1 — Calculate F1 Braking Distances
+# Project 1: Braking Distances: Stopping from 300 km/h
 
 ## Objective
 To see how far a Formula 1 car travels while braking. The speed taken to brake starts from 300 km/hr and the braking distance changes are also calculated with change in speed and deceleration.
