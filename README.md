@@ -42,6 +42,14 @@ Where must ballast sit to keep static front axle load inside the 44.5% to
 a 3600 mm wheelbase, the allowable ballast position range is 809.6 mm to
 1707.4 mm from the front axle, with the mid-window position at 1258.5 mm.
 
+### [Project 7: Vehicle Physics Foundations: Weight Distribution and Load Transfer](07-vehicle-physics/)
+How does load move around an F1 car under braking and cornering? Built first
+in Excel and then rebuilt independently in Python, the model starts from a
+45.25% front and 54.75% rear static distribution. At 5.0 g braking, the front
+axle carries 86.92% of the car and the rear axle falls to 104.4 kg. In
+cornering without aerodynamic downforce, the front inside wheel unloads at
+about 2.19 g and the rear inside wheel at about 3.24 g.
+
 ## Tools used
 
 Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
