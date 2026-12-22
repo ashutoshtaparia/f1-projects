@@ -1,0 +1,4 @@
+stiffness_case,stiffness_n_per_mm,front_corner_load_n,front_deflection_mm,rear_corner_load_n,rear_deflection_mm,limiting_corner,limiting_deflection_mm
+soft,150,5742.2,38.3,7018.2,46.8,rear,46.8
+medium,250,5742.2,23.0,7018.2,28.1,rear,28.1
+stiff,350,5742.2,16.4,7018.2,20.1,rear,20.1

@@ -1,0 +1,16 @@
+static_ride_height_mm,stiffness_case,stiffness_n_per_mm,clearance_300kmh_mm,clearance_350kmh_mm,contact_speed_kmh,meets_margin_at_350kmh
+30.0,soft,150,-16.8,-33.7,240.2,False
+30.0,medium,250,1.9,-8.2,310.1,False
+30.0,stiff,350,9.9,2.7,366.9,False
+35.0,soft,150,-11.8,-28.7,259.5,False
+35.0,medium,250,6.9,-3.2,335.0,False
+35.0,stiff,350,14.9,7.7,396.3,True
+40.0,soft,150,-6.8,-23.7,277.4,False
+40.0,medium,250,11.9,1.8,358.1,False
+40.0,stiff,350,19.9,12.7,423.7,True
+45.0,soft,150,-1.8,-18.7,294.2,False
+45.0,medium,250,16.9,6.8,379.8,True
+45.0,stiff,350,24.9,17.7,449.4,True
+50.0,soft,150,3.2,-13.7,310.1,False
+50.0,medium,250,21.9,11.8,400.4,True
+50.0,stiff,350,29.9,22.7,473.7,True

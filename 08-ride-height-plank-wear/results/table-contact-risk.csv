@@ -1,0 +1,4 @@
+stiffness_case,stiffness_n_per_mm,contact_speed_kmh,contact_within_sweep,clearance_300kmh_mm,clearance_350kmh_mm
+soft,150,277.4,True,-6.8,-23.7
+medium,250,358.1,False,11.9,1.8
+stiff,350,423.7,False,19.9,12.7
