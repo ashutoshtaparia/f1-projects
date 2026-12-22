@@ -50,6 +50,14 @@ axle carries 86.92% of the car and the rear axle falls to 104.4 kg. In
 cornering without aerodynamic downforce, the front inside wheel unloads at
 about 2.19 g and the rear inside wheel at about 3.24 g.
 
+### [Project 8: Ride Height vs. Plank Wear](08-ride-height-plank-wear/)
+How low can an F1 car run before downforce pushes the plank into the track?
+A Python model calculates downforce, corner loads, suspension deflection and
+running clearance from 50 km/h to 350 km/h. At 300 km/h, downforce reaches
+25.52 kN and the soft setup has already reached plank contact at 277.4 km/h.
+The recommended stiff setup, 350 N/mm at 35.0 mm static ride height, keeps
+7.7 mm clearance at 350 km/h, with calculated contact at 396.3 km/h.
+
 ## Tools used
 
 Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
