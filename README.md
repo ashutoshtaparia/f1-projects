@@ -67,6 +67,15 @@ at 50 km/h, falling to zero at 250 km/h. At the manufacturer-anchored fan
 power of 59.7 kW, the power crossover sits near 150 km/h, where similar
 power buys 2,000 kg of fan downforce against 720 kg from the wing.
 
+### [Project 10: Race Podium & Points Predictor](10-podium-predictor/)
+Can a model predict a podium before the race starts? Random Forest and
+XGBoost classifiers were trained on every season before 2026 (27,238
+driver-races, every row kept as-is) using six pre-race features only, then
+tested on the complete 2026 season. XGBoost found 46 of the 69 real podiums
+with a podium F1 of 0.6715, against 0.6222 for Random Forest and 0 for a
+lazy always-no-podium baseline that still scores 0.8636 accuracy. Grid
+position was the strongest feature.
+
 ## Tools used
 
-Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
+Python (Pandas, Matplotlib, NumPy, SciPy, scikit-learn, XGBoost, tif1), Excel, Audacity.
