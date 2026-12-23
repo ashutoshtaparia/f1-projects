@@ -58,6 +58,15 @@ running clearance from 50 km/h to 350 km/h. At 300 km/h, downforce reaches
 The recommended stiff setup, 350 N/mm at 35.0 mm static ride height, keeps
 7.7 mm clearance at 350 km/h, with calculated contact at 396.3 km/h.
 
+### [Project 9: Downforce on Demand - Modelling a Fan Car](09-fan-car/)
+What does a fan car buy, and what does it cost? Modelling the McMurtry
+Speirling Goodwood prototype against a conventional wing on the same 798 kg
+baseline car, the fan makes 2,000 kg of downforce at every speed while the
+wing makes 80 kg at 50 km/h. The theoretical cornering advantage is 3.61g
+at 50 km/h, falling to zero at 250 km/h. At the manufacturer-anchored fan
+power of 59.7 kW, the power crossover sits near 150 km/h, where similar
+power buys 2,000 kg of fan downforce against 720 kg from the wing.
+
 ## Tools used
 
 Python (Pandas, Matplotlib, NumPy, SciPy, tif1), Excel, Audacity.
