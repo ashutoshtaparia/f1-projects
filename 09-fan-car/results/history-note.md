@@ -1,0 +1,14 @@
+# History note: the fan car, the ban, and Le Pinnacle
+
+The Brabham BT46B raced once in Formula 1, at the 1978 Swedish Grand Prix, and Niki Lauda won in it. Gordon Murray's fan was driven from the gearbox and drew air through a radiator laid flat over the engine, which let Brabham argue that cooling, not aerodynamics, was its primary function. The same fan also extracted air from beneath the sealed underbody, so the car was pulled towards the ground whatever its road speed. Rival teams protested, the stewards allowed the car to race, and the result stood. Brabham then withdrew the car amid pressure from the other constructors, even though it had been judged legal as raced. Contemporary reporting in Motor Sport recorded that the CSI banned fan cars days later on safety grounds, while Murray maintained for decades that the car was never banned and that the loophole was simply closed. Either way, the BT46B never raced again, and no Formula 1 car has raced with a powered downforce fan since.
+
+The modern rule that closes the door is Article C3.2.2, Aerodynamic Influence, in Section C of the FIA Formula 1 Regulations. It states that any device or structure designed to bridge the gap between the sprung part of the car and the ground is strictly prohibited. It also states that the aerodynamic effect of any component not classified as bodywork must be incidental to its primary function, and that designs intended to enhance any such aerodynamic effects are prohibited. A fan whose purpose is to create downforce fails that test directly, and sealing skirts fail the bridging rule. That is why the McMurtry Speirling can exist as a track car but the same idea cannot be raced in Formula 1.
+
+Le Pinnacle is a regulation-free concept from a CGI presentation, not a built car. Its claimed figures include a 390 mm fan, about a tonne of fan downforce, 1,600 hp, a claimed 7g of cornering, a claimed 15 seconds a lap advantage, and a claimed 90 percent cost reduction. Every one of those numbers is a creator's claim for an unbuilt concept. None of them is used as an input anywhere in this project. The model in this repository is built only from McMurtry's published Speirling figures and the stated assumptions in inputs.py.
+
+## Sources
+
+- 1978 Swedish Grand Prix and Brabham BT46B race history: en.wikipedia.org/wiki/1978_Swedish_Grand_Prix
+- Contemporary Motor Sport reporting on the CSI decision, summarised with sources: thesecondgrid.com/explainers/brabham-fan-car-banned
+- FIA Formula 1 Regulations, Section C, Article C3.2.2: fia.com, Section C Technical Regulations
+- McMurtry Speirling Goodwood prototype and production PURE specifications: mcmurtry.com

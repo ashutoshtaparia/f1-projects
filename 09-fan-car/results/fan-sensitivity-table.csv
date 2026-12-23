@@ -1,0 +1,5 @@
+leakage_flow_m3_s,fan_power_kw,case
+0.5,7.0,sensitivity case
+1.0,14.0,sensitivity case
+2.0,28.0,sensitivity case
+4.26,59.7,"manufacturer-anchored, over 80 hp"
